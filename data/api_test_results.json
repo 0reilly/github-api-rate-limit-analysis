@@ -1,0 +1,252 @@
+[
+  {
+    "request_id": "burst_0",
+    "timestamp": "2025-11-14T02:26:17.424531",
+    "status_code": 200,
+    "response_time_ms": 101.96471214294434,
+    "rate_limit_remaining": "59",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "burst_1",
+    "timestamp": "2025-11-14T02:26:17.527639",
+    "status_code": 200,
+    "response_time_ms": 147.49670028686523,
+    "rate_limit_remaining": "59",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "burst_2",
+    "timestamp": "2025-11-14T02:26:17.676878",
+    "status_code": 200,
+    "response_time_ms": 109.87472534179688,
+    "rate_limit_remaining": "59",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "burst_3",
+    "timestamp": "2025-11-14T02:26:17.787883",
+    "status_code": 200,
+    "response_time_ms": 65.42348861694336,
+    "rate_limit_remaining": "58",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "burst_4",
+    "timestamp": "2025-11-14T02:26:17.854809",
+    "status_code": 200,
+    "response_time_ms": 74.60641860961914,
+    "rate_limit_remaining": "58",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "burst_5",
+    "timestamp": "2025-11-14T02:26:17.930824",
+    "status_code": 200,
+    "response_time_ms": 63.94219398498535,
+    "rate_limit_remaining": "57",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "burst_6",
+    "timestamp": "2025-11-14T02:26:17.996107",
+    "status_code": 200,
+    "response_time_ms": 79.86593246459961,
+    "rate_limit_remaining": "56",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "burst_7",
+    "timestamp": "2025-11-14T02:26:18.077200",
+    "status_code": 200,
+    "response_time_ms": 58.95400047302246,
+    "rate_limit_remaining": "57",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "burst_8",
+    "timestamp": "2025-11-14T02:26:18.137308",
+    "status_code": 200,
+    "response_time_ms": 126.7387866973877,
+    "rate_limit_remaining": "55",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "burst_9",
+    "timestamp": "2025-11-14T02:26:18.266165",
+    "status_code": 200,
+    "response_time_ms": 119.92049217224121,
+    "rate_limit_remaining": "54",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "sustained_0",
+    "timestamp": "2025-11-14T02:26:19.388398",
+    "status_code": 200,
+    "response_time_ms": 137.4650001525879,
+    "rate_limit_remaining": "56",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "sustained_1",
+    "timestamp": "2025-11-14T02:26:20.528459",
+    "status_code": 200,
+    "response_time_ms": 64.8050308227539,
+    "rate_limit_remaining": "53",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "sustained_2",
+    "timestamp": "2025-11-14T02:26:21.595672",
+    "status_code": 200,
+    "response_time_ms": 64.5134449005127,
+    "rate_limit_remaining": "55",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "sustained_3",
+    "timestamp": "2025-11-14T02:26:22.663196",
+    "status_code": 200,
+    "response_time_ms": 117.50316619873047,
+    "rate_limit_remaining": "52",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "sustained_4",
+    "timestamp": "2025-11-14T02:26:23.783416",
+    "status_code": 200,
+    "response_time_ms": 78.5975456237793,
+    "rate_limit_remaining": "58",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "sustained_5",
+    "timestamp": "2025-11-14T02:26:24.863658",
+    "status_code": 200,
+    "response_time_ms": 150.07853507995605,
+    "rate_limit_remaining": "59",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090784",
+    "success": true
+  },
+  {
+    "request_id": "sustained_6",
+    "timestamp": "2025-11-14T02:26:26.016610",
+    "status_code": 200,
+    "response_time_ms": 61.69390678405762,
+    "rate_limit_remaining": "51",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "sustained_7",
+    "timestamp": "2025-11-14T02:26:27.080656",
+    "status_code": 200,
+    "response_time_ms": 79.90503311157227,
+    "rate_limit_remaining": "54",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "sustained_8",
+    "timestamp": "2025-11-14T02:26:28.163199",
+    "status_code": 200,
+    "response_time_ms": 116.7454719543457,
+    "rate_limit_remaining": "57",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "sustained_9",
+    "timestamp": "2025-11-14T02:26:29.282230",
+    "status_code": 200,
+    "response_time_ms": 115.78869819641113,
+    "rate_limit_remaining": "50",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "varied_0",
+    "timestamp": "2025-11-14T02:26:29.500155",
+    "status_code": 200,
+    "response_time_ms": 131.72411918640137,
+    "rate_limit_remaining": "49",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "varied_1",
+    "timestamp": "2025-11-14T02:26:30.133851",
+    "status_code": 200,
+    "response_time_ms": 128.09038162231445,
+    "rate_limit_remaining": "56",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "varied_2",
+    "timestamp": "2025-11-14T02:26:31.264405",
+    "status_code": 200,
+    "response_time_ms": 142.44580268859863,
+    "rate_limit_remaining": "53",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "varied_3",
+    "timestamp": "2025-11-14T02:26:33.409657",
+    "status_code": 200,
+    "response_time_ms": 113.26241493225098,
+    "rate_limit_remaining": "52",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  },
+  {
+    "request_id": "varied_4",
+    "timestamp": "2025-11-14T02:26:38.529225",
+    "status_code": 200,
+    "response_time_ms": 63.776254653930664,
+    "rate_limit_remaining": "55",
+    "rate_limit_limit": "60",
+    "rate_limit_reset": "1763090777",
+    "success": true
+  }
+]
