@@ -46,7 +46,7 @@ This project provides a detailed investigation into how GitHub's API implements 
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/github-api-rate-limit-analysis.git
+git clone https://github.com/0reilly/github-api-rate-limit-analysis.git
 cd github-api-rate-limit-analysis
 
 # Install dependencies
@@ -81,19 +81,25 @@ python scripts/rate_limit_boundary_test_fixed.py
 
 ## 📊 Visualizations
 
-The project includes two comprehensive visualization sets:
+### API Test Visualizations
 
-1. **API Test Visualizations** (`api_test_visualizations.png`):
-   - Response times over requests
-   - Status code distribution
-   - Rate limit remaining tracking
-   - Response time histogram
+![API Test Visualizations](visualizations/api_test_visualizations.png)
 
-2. **Rate Limit Boundary Analysis** (`rate_limit_boundary_analysis.png`):
-   - Rate limit remaining with hits highlighted
-   - Response times by status code
-   - Cumulative requests vs rate limit
-   - Response times over test duration
+**Analysis:**
+- **Top Left**: Response times remain consistent (~100ms) across all requests
+- **Top Right**: All requests returned 200 status codes (successful)
+- **Bottom Left**: Rate limit decreases predictably with each request
+- **Bottom Right**: Response times follow a normal distribution around 100ms
+
+### Rate Limit Boundary Analysis
+
+![Rate Limit Boundary Analysis](visualizations/rate_limit_boundary_analysis.png)
+
+**Analysis:**
+- **Top Left**: Rate limit decreases steadily, with red line showing where limit was hit
+- **Top Right**: Green dots show successful requests (200), red dots show rate-limited requests (403)
+- **Bottom Left**: Cumulative requests vs remaining rate limit shows linear consumption
+- **Bottom Right**: Response times remain stable throughout the test duration
 
 ## 📋 Usage Examples
 
